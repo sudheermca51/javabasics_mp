@@ -4,7 +4,7 @@ public class ConditionalStatements {
 	
 	public static void main(String[] args) {
 		
-		boolean result=false;
+		boolean result=true;
 		
 		if(result) 
 		{
