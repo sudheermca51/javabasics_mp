@@ -5,7 +5,7 @@ public class ConditionalEx1 {
 	
 	public static void main(String[] args) {
 		
-		int num1=50,num2=30;
+		int num1=50,num2=80;
 		
 		if(num1>num2)
 		{
