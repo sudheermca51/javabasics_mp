@@ -3,7 +3,7 @@ package constructor;
 public class GlobalVsLocal {
 	
 	int i=10;//global variable
-	int j =20;
+	int j =50;
 	
 	void m1() 
 	{
