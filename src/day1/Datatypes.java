@@ -4,7 +4,7 @@ public class Datatypes {
 
 	public static void main(String[] args) {
 		
-		byte age=10;
+		byte age=20;
 		short year=2024;
 		int population=100000;
 		long distance=10000000000L;
